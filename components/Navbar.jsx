@@ -33,13 +33,13 @@ export default function Navbar() {
               +91 93596 28675
             </a>
             <div className="flex items-center space-x-2">
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-full border border-gray-300 flex items-center justify-center hover:border-emerald-600 hover:text-emerald-600 transition-all">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-9 h-9 text-gray-600 rounded-full border border-gray-300 flex items-center justify-center hover:border-emerald-600 hover:text-emerald-600 transition-all">
                 <Facebook className="w-4 h-4" />
               </a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-full border border-gray-300 flex items-center justify-center hover:border-emerald-600 hover:text-emerald-600 transition-all">
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="w-9 h-9 text-gray-600 rounded-full border border-gray-300 flex items-center justify-center hover:border-emerald-600 hover:text-emerald-600 transition-all">
                 <Linkedin className="w-4 h-4" />
               </a>
-              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-full border border-gray-300 flex items-center justify-center hover:border-emerald-600 hover:text-emerald-600 transition-all">
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="w-9 h-9 text-gray-600 rounded-full border border-gray-300 flex items-center justify-center hover:border-emerald-600 hover:text-emerald-600 transition-all">
                 <Twitter className="w-4 h-4" />
               </a>
             </div>

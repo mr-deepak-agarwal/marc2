@@ -46,7 +46,7 @@ export default function CaseStudies() {
 
         <div className="flex flex-wrap justify-center gap-3 mb-12" role="group" aria-label="Filter case studies">
           {categories.map((cat) => (
-            <button key={cat} className="px-6 py-2.5 rounded-full border-2 border-gray-200 hover:border-emerald-600 hover:text-emerald-600 text-[14px] font-medium transition-colors">
+            <button key={cat} className="px-6 py-2.5 rounded-full border-2 text-gray-600 border-gray-200 hover:border-emerald-600 hover:text-emerald-600 text-[14px] font-medium transition-colors">
               {cat}
             </button>
           ))}
